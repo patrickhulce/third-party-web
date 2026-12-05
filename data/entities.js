@@ -6223,6 +6223,13 @@ module.exports = [
     domains: ['*.lockerdome.com'],
   },
   {
+    name: 'LogBrew',
+    homepage: 'https://logbrew.co/',
+    category: 'utility',
+    domains: ['*.logbrew.co'],
+    examples: ['api.logbrew.co'],
+  },
+  {
     name: 'Logentries',
     company: 'Rapid',
     category: 'utility',
