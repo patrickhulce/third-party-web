@@ -12792,6 +12792,13 @@ module.exports = [
     domains: ['*.statable.com'],
   },
   {
+    name: 'A7s Analytics',
+    company: 'RAPHAEL AI PTE. LTD.',
+    homepage: 'https://a7s.ai/',
+    category: 'analytics',
+    domains: ['*.a7s.ai'],
+  },
+  {
     name: 'Micro Analytics',
     company: 'Micro Analytics',
     homepage: 'https://microanalytics.io/',
