@@ -12106,7 +12106,16 @@ module.exports = [
     name: 'Consent Manager CMP',
     homepage: 'https://consentmanager.net',
     category: 'consent-provider',
-    domains: ['consentmanager.mgr.consensu.org', '*.consentmanager.mgr.consensu.org'],
+    domains: [
+      'consentmanager.mgr.consensu.org',
+      '*.consentmanager.mgr.consensu.org',
+      '*.consentmanager.net',
+    ],
+    examples: [
+      'cdn.consentmanager.net',
+      'delivery.consentmanager.net',
+      'a.delivery.consentmanager.net',
+    ],
   },
   {
     name: 'Conversant CMP',
