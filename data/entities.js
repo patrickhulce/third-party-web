@@ -12792,6 +12792,13 @@ module.exports = [
     domains: ['*.statable.com'],
   },
   {
+    name: 'PostHog',
+    homepage: 'https://posthog.com/',
+    category: 'analytics',
+    domains: ['*.posthog.com'],
+    examples: ['us.i.posthog.com', 'us-assets.i.posthog.com', 'eu.i.posthog.com', 'eu-assets.i.posthog.com'],
+  },
+  {
     name: 'Micro Analytics',
     company: 'Micro Analytics',
     homepage: 'https://microanalytics.io/',
