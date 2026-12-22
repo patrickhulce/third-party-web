@@ -841,6 +841,12 @@ module.exports = [
     ],
   },
   {
+    name: 'Stape',
+    homepage: 'https://stape.io/',
+    category: 'tag-manager',
+    domains: ['*.stape.io', '*.stape.net'],
+  },
+  {
     name: 'Pubmatic',
     homepage: 'https://pubmatic.com/',
     category: 'ad',
