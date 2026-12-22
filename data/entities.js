@@ -1344,6 +1344,13 @@ module.exports = [
     examples: ['serve.albacross.com'],
   },
   {
+    name: 'Leadinfo',
+    homepage: 'https://www.leadinfo.com/',
+    category: 'marketing',
+    domains: ['*.leadinfo.com', '*.leadinfo.net', '*.ldnfrpl.com'],
+    examples: ['cdn.leadinfo.net', 'collector.leadinfo.net', 'api.leadinfo.com'],
+  },
+  {
     name: 'TrafficJunky',
     homepage: 'https://www.trafficjunky.com/',
     category: 'ad',
